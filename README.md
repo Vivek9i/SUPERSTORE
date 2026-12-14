@@ -33,6 +33,20 @@ as a final diploma project for ADWE
 - PHP
 - MySQL
 - XAMPP
+## 📸 Website Screenshots
+
+### Home Page
+![Home Page](screenshots/homepage.png)
+
+### Product Details
+![Product Details](screenshots/product-details.png)
+
+### Shopping Cart
+![Shopping Cart](screenshots/cart.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
 
 ## ⚙️ Installation
 

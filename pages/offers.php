@@ -1,0 +1,3 @@
+<?php $title='Special Offers - SUPERSTORE'; $stmt=db()->query('SELECT * FROM products WHERE status="active" AND discount>0 ORDER BY discount DESC LIMIT 8'); $products=$stmt->fetchAll(); ?>
+<section class="offers-banner"><div class="container"><span class="eyebrow">MEGA SAVINGS</span><h1>Best Deals of the Season</h1><p>Save more on everyday favorites.</p></div></section>
+<section class="container section"><div class="section-heading"><div><span class="eyebrow">SPECIAL OFFERS</span><h2>Up to 28% Off</h2></div></div><div class="product-grid"><?php foreach($products as $product) include __DIR__.'/../includes/product_card.php'; ?></div></section>
